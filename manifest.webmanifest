@@ -1,0 +1,9 @@
+{
+  "name": "Strava Sparko",
+  "short_name": "Sparko",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101010",
+  "theme_color": "#101010",
+  "description": "Aplikasi pencatat aktivitas lari pribadi."
+}
